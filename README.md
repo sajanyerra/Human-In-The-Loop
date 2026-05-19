@@ -59,6 +59,9 @@ npm run dev
 - API: **http://localhost:8000/docs**
 - UI: **http://localhost:3000**
 
+
+![App screenshot](frontend/1HITL.png))
+
 ### With Docker
 
 ```bash
