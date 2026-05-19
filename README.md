@@ -31,6 +31,7 @@ and the human who needs to sign off.
 - **LangGraph-compatible** — interrupt/resume pattern for AI agent frameworks
 - **Single SQLite database** — all data stays local, zero external dependencies
 
+![App screenshot](frontend/2HITL.png)
 ---
 
 ## Quick Start
