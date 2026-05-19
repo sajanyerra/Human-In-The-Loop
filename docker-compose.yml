@@ -3,6 +3,13 @@ services:
     build: ./backend
     ports:
       - "8000:8000"
+    environment:
+      - HITL_SMTP_HOST=sandbox.smtp.mailtrap.io
+      - HITL_SMTP_PORT=465
+      - HITL_SMTP_USER=79fe2ab597d458
+      - HITL_SMTP_PASSWORD=9ca7b511d35341
+      - HITL_EMAIL_FROM=hitl@test.local
+      - HITL_EMAIL_TO=test@inbox.local
     volumes:
       - hitl_data:/app
     healthcheck:
